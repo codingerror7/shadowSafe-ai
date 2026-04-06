@@ -7,7 +7,7 @@ export const triggerSOS = async (req, res) => {
   try {
     const { latitude, longitude, audioPath } = req.body;
 
-    if (!latitude || !longitude)
+    if (!latitude || !longitude)    
       return res.status(400).json({ success: false, message: 'Location required hai' });
 
     // ✅ TrustedContact.find() — model se call karo
